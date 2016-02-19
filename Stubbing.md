@@ -1,4 +1,4 @@
-# Mocking
+# Stubbing
 
 This file contains examples on supported methods to for mocking.
 
