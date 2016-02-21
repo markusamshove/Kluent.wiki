@@ -1,8 +1,8 @@
 # Stubbing
 
-This file contains examples on supported methods to for mocking.
+This file contains examples on supported methods for mocking. All methods use Mockito.
 
-All the methods use Mockito.
+Further examples can be seen in the [tests](https://github.com/MarkusAmshove/Kluent/blob/master/src/test/kotlin/org/amshove/kluent/tests/mocking/StubTests.kt)
 
 ## Setup a mock
 
