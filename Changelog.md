@@ -1,3 +1,22 @@
+# 1.11
+* Provide methods for common String operations ([Issue](https://github.com/MarkusAmshove/Kluent/issues/12) | [PR](https://github.com/MarkusAmshove/Kluent/pull/13) | thanks to [@goreRatzeze](https://github.com/goreRatzete)):
+
+    shouldStartWith
+
+    shouldNotStartWith
+
+    shouldEndWith
+
+    shouldNotEndWith
+
+    shouldContain
+
+    shouldNotContain
+
+    shouldMatch
+
+    shouldNotMatch
+
 # 1.10
 
 * Provide methods to test maps ([Issue](https://github.com/MarkusAmshove/Kluent/issues/10) | [PR](https://github.com/MarkusAmshove/Kluent/pull/11) | thanks to [@goreRatzeze](https://github.com/goreRatzete)):
