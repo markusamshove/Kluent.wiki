@@ -1,3 +1,10 @@
+# 1.13
+* Provide methods to check if an object is a given instance ([PR](https://github.com/MarkusAmshove/Kluent/pull/16) | thanks to [@GAumala](https://github.com/GAumala))
+
+    shouldBeInstanceOf
+
+    shouldNotBeInstanceOf
+
 # 1.12
 * Update Kotlin to 1.0.6 ([Issue](https://github.com/MarkusAmshove/Kluent/issues/14) | [PR](https://github.com/MarkusAmshove/Kluent/pull/15))
 
