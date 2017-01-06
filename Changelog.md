@@ -1,3 +1,20 @@
+# 1.14
+* Introduce numerical operations ([Issue](https://github.com/MarkusAmshove/Kluent/issues/17) | [PR](https://github.com/MarkusAmshove/Kluent/pull/18))
+
+    shouldBeGreaterOrEqualTo
+
+    shouldBeGreaterThan
+
+    shouldBeLessOrEqualTo
+
+    shouldBeLessThan
+
+    shouldBePositive
+
+    shouldBeNegative
+
+    shouldBeInRange
+
 # 1.13
 * Provide methods to check if an object is a given instance ([PR](https://github.com/MarkusAmshove/Kluent/pull/16) | thanks to [@GAumala](https://github.com/GAumala))
 
